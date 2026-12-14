@@ -6,10 +6,6 @@ Aplikacja internetowa umożliwiająca klientom rezerwowanie wizyt w salonie fryz
 
 - Wiktor Szymański
 
-Klasa 5 technikum informatycznego  
-Przedmiot: Tworzenie stron i aplikacji internetowych  
-Rok szkolny: 2026/2027
-
 ## Opis systemu
 
 System obsługuje trzy role użytkowników: klienta, pracownika i administratora.
@@ -82,12 +78,4 @@ Diagram ERD znajduje się w pliku `database/erd.png`.
 - Eksport rezerwacji do PDF
 - Powiadomienia e-mail o rezerwacji
 
-## Status projektu
 
-Projekt realizowany w ramach pięciu etapów ocenianych:
-
-1. Projekt systemu, GitHub i baza danych – 25.09.2026
-2. Użytkownicy, rejestracja i logowanie – 16.10.2026
-3. Panel administracyjny – 06.11.2026
-4. Część klienta i system rezerwacji – 20.11.2026
-5. Gotowy projekt i prezentacja – 27.11.2026
